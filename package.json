@@ -1,0 +1,20 @@
+{
+  "name": "part1_backend",
+  "version": "1.0.0",
+  "description": "part1 services",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "dhonor",
+  "license": "ISC",
+  "keywords": [
+    "part1",
+    "services"
+  ],
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
